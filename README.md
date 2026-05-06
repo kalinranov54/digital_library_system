@@ -47,7 +47,7 @@ born             year                               │
 
 ### 1. MongoDB — два варианта
 
-# Вариант A: Локална инсталация
+Локална инсталация
 - Свалете от https://www.mongodb.com/try/download/community
 - Стартирайте: `mongod`
 
