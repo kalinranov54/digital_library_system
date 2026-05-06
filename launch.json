@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶ Digital Library",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/library.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
